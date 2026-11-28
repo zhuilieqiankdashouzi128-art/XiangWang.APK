@@ -95,7 +95,8 @@ App 本身负责设置界面与参数存储。以下功能依赖注入框架（L
 
 校验
 
-文件 大小 SHA-256
-湘忘-1.0.apk 10,354,545 B 20358a13dfc027e627f496e6503e42117dd921d2c930dd8c9e3c6c1b2503f5e0
-湘忘-KSU-v1.3.zip 9,991,921 B 55df397fafa0f5ea4ebecc1db0bf03b487660b2454abd2b461110eea0d771147
+文件 ：湘忘-1.0.apk 湘忘-KSU-v1.3.zip
+大小 ：10,354,545 B 9,991,921 B 
+SHA-256:20358a13dfc027e627f496e6503e42117dd921d2c930dd8c9e3c6c1b2503f5e0 55df397fafa0f5ea4ebecc1db0bf03b487660b2454abd2b461110eea0d771147
+ 
 
